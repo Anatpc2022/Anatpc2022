@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou Ana Cláudia 👋
 
-<!--
-**Anatpc2022/Anatpc2022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedora Full Stack Jr | Web & Mobile
 
-Here are some ideas to get you started:
+## Tecnologias
+- React
+- Flutter
+- JavaScript
+- TypeScript
+- Node.js
+- C#
+- SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Atualmente focada em:
+📱 Flutter  
+🌐 React  
+🚀 Projetos reais para portfólio
+
+## Contato
+LinkedIn: linkedin.com/in/ana-cláudia-silva-7344292a5
